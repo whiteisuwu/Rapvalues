@@ -4966,7 +4966,7 @@ return {
     ["USA Football_Sword_None_USA Football"] = 8959,
     ["USA Supporter_Emote_None_1237"] = 35,
     ["Using a Calc (Calculator)_Emote_None_169"] = 32,
-    ["Valentine Hearts_Emote_None_145"] = 11474,
+    ["Valentine Hearts_Emote_None_145"] = 12500,
     ["Valentine Love_Explosion_None_Loving Burst"] = 0,
     ["Valentine Love_Explosion_None_Valentine Love"] = 31,
     ["Valkyrien Blade_Sword_None_Valkyrien Blade"] = 294,
