@@ -3253,7 +3253,7 @@ return {
     ["Monkey Taunt_Emote_None_105"] = 17,
     ["Monster Mash_Emote_None_309"] = 5,
     ["Monsterblade_Sword_None_Monsterblade"] = 0,
-    ["Montagem Miau_Emote_None_1185"] = 8001,
+    ["Montagem Miau_Emote_None_1185"] = 8500,
     ["Montagem Tomada_Emote_None_1017"] = 3116,
     ["Moon Cycle Explosion_Explosion_None_Moon Cycle Explosion"] = 156,
     ["Moon Cycle Saber_Sword_None_Moon Cycle Saber"] = 154,
