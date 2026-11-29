@@ -750,7 +750,7 @@ return {
     ["Chroma Pearlblade_Sword_None_Chroma Pearlblade"] = 2745,
     ["Chroma Scythe Emote_Emote_None_349"] = 1506,
     ["Chroma Scythe Explosion_Explosion_None_Chroma Scythe Explosion"] = 793,
-    ["Chroma Scythe_Sword_None_Chroma Scythe"] = 7240,
+    ["Chroma Scythe_Sword_None_Chroma Scythe"] = 8000,
     ["Chroma Seal_Sword_None_Chroma Seal"] = 35693,
     ["Chroma Shortaxe_Sword_None_Chroma Shortaxe"] = 477,
     ["Chroma Shuriken_Sword_Finisher_Chroma Shuriken"] = 1153,
