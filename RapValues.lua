@@ -1939,7 +1939,7 @@ return {
     ["Elven Moonblade_Sword_None_Elven Moonblade"] = 13,
     ["Elven Spark_None"] = 0,
     ["Elven Touch_Explosion_None_Elven Touch"] = 3,
-    ["Ember Autumn Bloom_Explosion_None_Ember Autumn Bloom"] = 1,
+    ["Ember Autumn Bloom_Explosion_None_Ember Autumn Bloom"] = 100,
     ["Ember Blade_Sword_None_Ember Blade"] = 4,
     ["Ember Burst_Explosion_None_Ember Burst"] = 5,
     ["Ember Splash_Explosion_None_Ember Splash"] = 3,
