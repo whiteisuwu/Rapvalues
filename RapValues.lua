@@ -4096,7 +4096,7 @@ return {
     ["Rose Bow Emote_Emote_None_422"] = 100,
     ["Rose Bow_Sword_None_Rose Bow"] = 401,
     ["Rose Gas_Explosion_None_Rose Gas"] = 91,
-    ["Rose Gift_Emote_None_144"] = 13195,
+    ["Rose Gift_Emote_None_144"] = 13500,
     ["Rose Greatsword_Sword_None_Rose Greatsword"] = 4000000,
     ["Rose Mirage Bloom_Explosion_None_Rose Mirage Bloom"] = 50,
     ["Rose Petal Rupture_Explosion_None_Rose Petal Rupture"] = 12,
