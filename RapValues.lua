@@ -3099,7 +3099,7 @@ return {
     ["Lotus Meditation_Emote_None_136"] = 18,
     ["Love Blade_Sword_None_Love Blade"] = 227,
     ["Love Bow_Explosion_None_Love Bow"] = 157,
-    ["Love For You_Emote_None_1167"] = 14126,
+    ["Love For You_Emote_None_1167"] = 17009,
     ["Love Letter_Emote_None_778"] = 15,
     ["Love Pop_Explosion_None_Love Pop"] = 72,
     ["Love Sickle_Sword_None_Love Sickle"] = 162,
