@@ -694,7 +694,7 @@ return {
     ["Cherry Blossom Spear_Sword_None_Cherry Blossom Spear"] = 632,
     ["Cherry Blossom Tree_Explosion_None_Cherry Blossom Tree"] = 609,
     ["Cherub Emote_Emote_None_1287"] = 482,
-    ["Cherub_Sword_None_Cherub"] = 12500,
+    ["Cherub_Sword_None_Cherub"] = 13000,
     ["Chest Beat_Emote_None_219"] = 4,
     ["Chestnut Emberbrand_Sword_None_Chestnut Emberbrand"] = 3,
     ["Chic Pop_Explosion_None_Chick Pop"] = 7,
