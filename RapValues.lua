@@ -375,7 +375,7 @@ return {
     ["Black Hole Edge_Sword_None_Black Hole Edge"] = 13,
     ["Black Ninja Katana Emote_Emote_None_449"] = 285,
     ["Black Ninja Katana_Sword_Finisher_Black Ninja Katana"] = 29633,
-    ["Black Ninja Katana_Sword_None_Black Ninja Katana"] = 9574,
+    ["Black Ninja Katana_Sword_None_Black Ninja Katana"] = 9800,
     ["Black Ninja Star Emote_Emote_None_512"] = 127,
     ["Black Ninja Star Explosion_Explosion_None_Black Ninja Star Explosion"] = 549,
     ["Black Ninja Star_Sword_None_Black Ninja Star"] = 1646,
