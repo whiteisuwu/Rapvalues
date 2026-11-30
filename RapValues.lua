@@ -2978,7 +2978,7 @@ return {
     ["Kitsune_Sword_None_Kitsune"] = 60627,
     ["Kitty Katana Emote_Emote_None_1117"] = 651,
     ["Kitty Katana Explosion_Explosion_None_Kitty Katana Explosion"] = 6428,
-    ["Kitty Katana_Sword_None_Kitty Katana"] = 25100,
+    ["Kitty Katana_Sword_None_Kitty Katana"] = 21000,
     ["Kitty Launcher Emote_Emote_None_554"] = 2458,
     ["Kitty Launcher_Sword_None_Kitty Launcher"] = 18842,
     ["Kitty Rocket_Explosion_None_Kitty Rocket"] = 11334,
