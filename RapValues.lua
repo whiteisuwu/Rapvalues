@@ -2005,7 +2005,7 @@ return {
     ["Eternal Edge_Sword_None_Eternal Edge"] = 7,
     ["Eternal Ice_Sword_None_Eternal Ice"] = 13,
     ["Eternal Nightmare_Sword_None_Eternal Nightmare"] = 1388,
-    ["Eternal Piercer_Sword_None_Eternal Piercer"] = 3400,
+    ["Eternal Piercer_Sword_None_Eternal Piercer"] = 34000,
     ["Eternal Rupture_Explosion_None_Eternal Rupture"] = 7,
     ["Eternal Scythe_Sword_Finisher_Eternal Scythe"] = 45651,
     ["Eternal Scythe_Sword_None_Eternal Scythe"] = 2646,
