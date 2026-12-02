@@ -3722,7 +3722,7 @@ return {
     ["Pollenated Bloom_Explosion_None_Pollenated Bloom"] = 18,
     ["Pom Pom_Emote_None_117"] = 18,
     ["Popcorn_Emote_None_986"] = 36,
-    ["Popular_Emote_None_831"] = 1424,
+    ["Popular_Emote_None_831"] = 1800,
     ["Porcospino Stivale_Explosion_None_Porcospino Stivale"] = 2,
     ["Portal To Hell_Explosion_None_Portal To Hell"] = 6,
     ["portal wings_Sword_None_portal wings"] = 0,
