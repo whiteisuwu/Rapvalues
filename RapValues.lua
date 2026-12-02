@@ -1969,7 +1969,7 @@ return {
     ["Emerald Pixelpiercer_Sword_None_Emerald Pixelpiercer"] = 2,
     ["Emerald Valor_Sword_None_Emerald Valor"] = 2,
     ["Emerald Warden Blade_Sword_None_Emerald Warden Blade"] = 2,
-    ["Emperor Blade_Sword_None_Emperor Blade"] = 1320,
+    ["Emperor Blade_Sword_None_Emperor Blade"] = 1200,
     ["Emperor's Axe_Sword_None_Emperor's Axe"] = 13,
     ["Emperor's Collapse_Explosion_None_Emperor's Collapse"] = 11,
     ["Emperor's Lance_Sword_None_Emperor's Lance"] = 39,
