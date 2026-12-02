@@ -388,7 +388,7 @@ return {
     ["Blackhole Katana_Sword_None_Blackhole Katana"] = 108,
     ["Blackhole Scythe_Sword_None_Blackhole Scythe"] = 115,
     ["Blackhole Set_Sword_None_Blackhole Set"] = 4419,
-    ["Blackhole Sword_Sword_None_Blackhole Sword"] = 4171,
+    ["Blackhole Sword_Sword_None_Blackhole Sword"] = 1600,
     ["Blackhole Vortex_Explosion_None_Blackhole Vortex"] = 7,
     ["Blackhole_Explosion_None_Blackhole Normal"] = 3,
     ["Blade Dance_Emote_None_34"] = 163,
