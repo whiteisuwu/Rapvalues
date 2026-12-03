@@ -2591,7 +2591,7 @@ return {
     ["guitar lim_None"] = 0,
     ["Gull Wing_Sword_None_Gull Wing"] = 6,
     ["Gummy Pop_Explosion_None_Gummy Pop"] = 3,
-    ["Gyaru Katana_Emote_None_1179"] = 400,
+    ["Gyaru Katana_Emote_None_1179"] = 255,
     ["Gyaru Katana_Sword_None_Gyaru Katana"] = 4205,
     ["Gyaru's Selfie_Explosion_None_Gyaru's Selfie"] = 379,
     ["Gymanstic Failure_Emote_None_320"] = 243,
