@@ -4810,7 +4810,7 @@ return {
     ["T-Tornado_Emote_None_844"] = 5,
     ["Tai Chai_Emote_None_137"] = 7,
     ["Tailwhip_Emote_None_1296"] = 366,
-    ["Tailwhip_Sword_None_Tailwhip"] = 6038,
+    ["Tailwhip_Sword_None_Tailwhip"] = 6200,
     ["Take a Nap_Emote_None_858"] = 135,
     ["Talking To You_Emote_None_1143"] = 5,
     ["Tanto_Sword_None_Tanto"] = 2,
