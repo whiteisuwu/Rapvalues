@@ -4689,7 +4689,7 @@ return {
     ["Storm's Domain_Sword_None_Storm's Domain"] = 4,
     ["Stormbane Emote_Emote_None_990"] = 160,
     ["Stormbane Explosion_Explosion_None_Stormbane Explosion"] = 360,
-    ["Stormbane_Sword_None_Stormbane"] = 2500,
+    ["Stormbane_Sword_None_Stormbane"] = 10582,
     ["Stormbreaker Burst_Explosion_None_Stormbreaker Burst"] = 3,
     ["Stormbreaker Claymore_Sword_None_Stormbreaker Claymore"] = 14146,
     ["Stormfang_Sword_None_Stormfang"] = 3,
