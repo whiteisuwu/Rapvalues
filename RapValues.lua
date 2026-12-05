@@ -3735,7 +3735,7 @@ return {
     ["Present Exchange_Emote_None_669"] = 85,
     ["Presentslicer_Sword_None_Presentslicer"] = 5,
     ["Pressure Implosion_Explosion_None_Pressure Implosion"] = 17,
-    ["Primordial Blade_Sword_None_Primordial Blade"] = 1088,
+    ["Primordial Blade_Sword_None_Primordial Blade"] = 300,
     ["Primordial Explosion_Explosion_None_Primordial Dust Explosion"] = 60,
     ["Primordial Lance_Emote_None_1266"] = 42,
     ["Primordial Lance_Sword_None_Primordial Lance"] = 315,
