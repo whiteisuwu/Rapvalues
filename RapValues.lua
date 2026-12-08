@@ -731,7 +731,7 @@ return {
     ["Chroma Blade Emote_Emote_None_348"] = 483,
     ["Chroma Blade Explosion_Explosion_None_Chroma Blade Explosion"] = 1335,
     ["Chroma Blade_Sword_Finisher_Chroma Blade"] = 53324,
-    ["Chroma Blade_Sword_None_Chroma Blade"] = 14916,
+    ["Chroma Blade_Sword_None_Chroma Blade"] = 17000,
     ["Chroma Blaster_Sword_None_Chroma Blaster"] = 160,
     ["Chroma Blossom_Explosion_None_Chroma Blossom"] = 10,
     ["Chroma Cards_Sword_Finisher_Chroma Cards"] = 300000,
