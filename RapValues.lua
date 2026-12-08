@@ -67,7 +67,7 @@ return {
     ["Alienated Backblade_Sword_None_Alienated Backblade"] = 191769,
     ["Alienated Backscythe_Sword_None_Alienated Backscythe"] = 5000000,
     ["Alienated Portal_Explosion_None_Alienated Portal"] = 39,
-    ["Aligned Constellation_Sword_None_Aligned Constellation"] = 5453,
+    ["Aligned Constellation_Sword_None_Aligned Constellation"] = 4400,
     ["All-Star Striker_Sword_None_All-Star Striker"] = 1311,
     ["Allseeing Seer_Sword_None_Allseeing Seer"] = 5000001,
     ["Allseeing Spear_Sword_None_Allseeing Spear"] = 569510,
