@@ -174,7 +174,7 @@ return {
     ["Astral Moon_Explosion_None_Astral Moon"] = 93,
     ["Astral Riftblade_Sword_None_Astral Riftblade"] = 56,
     ["Astral Ruinblade_Sword_None_Astral Ruinblade"] = 114,
-    ["Astral Rupture_Sword_None_Astral Rupture"] = 3429,
+    ["Astral Rupture_Sword_None_Astral Rupture"] = 2500,
     ["Astral Seraph Blade_Emote_None_1250"] = 169,
     ["Astral Seraph Blade_Sword_None_Astral Seraph Blade"] = 3568,
     ["Astral Seraph Explosion_Explosion_None_Astral Seraph Explosion"] = 261,
