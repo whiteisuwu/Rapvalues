@@ -3431,7 +3431,7 @@ return {
     ["Ninja Shuriken_Sword_None_Ninja Shuriken"] = 264,
     ["Ninja Training_Emote_None_942"] = 4,
     ["Ninja Wall Flip_Emote_None_939"] = 3,
-    ["NO BATIDÃO_Emote_None_1272"] = 6234,
+    ["NO BATIDÃO_Emote_None_1272"] = 4000,
     ["NOBATJUSTPLUSH_Sword_None_NOBATJUSTPLUSH"] = 0,
     ["Noble Fang_Sword_None_Noble Fang"] = 8,
     ["Noise Maker_Emote_None_65"] = 48,
