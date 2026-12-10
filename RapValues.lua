@@ -2224,7 +2224,7 @@ return {
     ["Foul Play_Emote_None_333"] = 36,
     ["Fox Katana Emote_Emote_None_1119"] = 292,
     ["Fox Katana Explosion_Explosion_None_Fox Katana Explosion"] = 516,
-    ["Fox Katana_Sword_None_Fox Katana"] = 4833,
+    ["Fox Katana_Sword_None_Fox Katana"] = 6000,
     ["Foxfang Dagger_Sword_None_Foxfang Dagger"] = 4,
     ["Foxfire Ritual_Emote_None_793"] = 7,
     ["Fracture Blade_Sword_None_Fracture Blade"] = 4,
