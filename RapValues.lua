@@ -4637,7 +4637,7 @@ return {
     ["Star Shower_Emote_None_462"] = 8,
     ["Star Wand Emote_Emote_None_1019"] = 182,
     ["Star Wand Explosion_Explosion_None_Star Wand Explosion"] = 472,
-    ["Star Wand_Sword_None_Star Wand"] = 7724,
+    ["Star Wand_Sword_None_Star Wand"] = 3300,
     ["Star-Crossed Waltz_Emote_None_775"] = 12,
     ["Starbloom Blade_Sword_None_Starbloom Blade"] = 162,
     ["Starbloom Scythe Emote_Emote_None_1028"] = 119,
