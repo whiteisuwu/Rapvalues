@@ -4635,7 +4635,7 @@ return {
     ["Staff of the Worthy_Sword_None_Staff of the Worthy"] = 18,
     ["Star Crusher_Sword_None_Star Crusher"] = 14,
     ["Star Shower_Emote_None_462"] = 8,
-    ["Star Wand Emote_Emote_None_1019"] = 181,
+    ["Star Wand Emote_Emote_None_1019"] = 3300,
     ["Star Wand Explosion_Explosion_None_Star Wand Explosion"] = 486,
     ["Star Wand_Sword_None_Star Wand"] = 7024,
     ["Star-Crossed Waltz_Emote_None_775"] = 12,
