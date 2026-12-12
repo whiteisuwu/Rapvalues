@@ -2388,7 +2388,7 @@ return {
     ["Garland Glimmerblade_Sword_None_Garland Glimmerblade"] = 3,
     ["Gates of Yomi_Explosion_None_Gates of Yomi"] = 11,
     ["Gecko Rig_Sword_None_Gecko Rig"] = 0,
-    ["Gecko_Emote_None_1311"] = 5441,
+    ["Gecko_Emote_None_1311"] = 1100,
     ["Gecko_Sword_None_Gecko"] = 39389,
     ["Gecko's Taunt Explosion_Explosion_None_Gecko's Taunt Explosion"] = 3102,
     ["Gentleman_Emote_None_885"] = 8,
