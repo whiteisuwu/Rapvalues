@@ -672,7 +672,7 @@ return {
     ["Celestial Vanguard_Sword_None_Celestial Vanguard"] = 6,
     ["Celestial Vow Explosion_Explosion_None_Celestial Vow Explosion"] = 568,
     ["Celestial Vow_Emote_None_1312"] = 358,
-    ["Celestial Vow_Sword_None_Celestial Vow"] = 4092,
+    ["Celestial Vow_Sword_None_Celestial Vow"] = 4600,
     ["Celestial Whisper_Sword_None_Celestial Whisper"] = 31568,
     ["Cerberus_Sword_None_Cerberus"] = 5,
     ["Cerberus' Fang_Sword_None_Cerberus' Fang"] = 3,
