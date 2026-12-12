@@ -2763,7 +2763,7 @@ return {
     ["Holographic Sword_Sword_None_Holographic Sword"] = 9,
     ["Holy Aetherwing_Sword_None_Holy Aetherwing"] = 3,
     ["Holy Axe_Sword_None_Holy Axe"] = 5,
-    ["Holy Blade_Sword_None_Holy Blade"] = 6585,
+    ["Holy Blade_Sword_None_Holy Blade"] = 1500,
     ["Holy Lance_Sword_None_Holy Lance"] = 4,
     ["Holy Runic Blade_Sword_None_Holy Runic Blade"] = 3000000,
     ["Holy Sword_Sword_None_Holy Sword"] = 8,
