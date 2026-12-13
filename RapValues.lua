@@ -2390,7 +2390,7 @@ return {
     ["Gates of Yomi_Explosion_None_Gates of Yomi"] = 11,
     ["Gecko Rig_Sword_None_Gecko Rig"] = 0,
     ["Gecko_Emote_None_1311"] = 500,
-    ["Gecko_Sword_None_Gecko"] = 30000,
+    ["Gecko_Sword_None_Gecko"] = 29397,
     ["Gecko's Taunt Explosion_Explosion_None_Gecko's Taunt Explosion"] = 3703,
     ["Gentleman_Emote_None_885"] = 8,
     ["Germany Explosion_Explosion_None_Germany Explosion"] = 1891,
