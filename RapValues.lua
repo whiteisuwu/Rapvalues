@@ -2462,7 +2462,7 @@ return {
     ["Glacial Spike_Sword_None_Glacial Spike"] = 11,
     ["Glacial Strike_Sword_None_Glacial Strike"] = 11,
     ["Glacial Tyrant_Sword_None_Glacial Tyrant"] = 71623,
-    ["Glacialis Requiem_Sword_None_Glacialis Requiem"] = 3241,
+    ["Glacialis Requiem_Sword_None_Glacialis Requiem"] = 1500,
     ["Glacier Blade_Sword_None_Glacier Blade"] = 3,
     ["Glacier Carver_Sword_None_Glacier Carver"] = 4,
     ["Glacier Fang_Sword_None_Glacier Fang"] = 3,
