@@ -3433,7 +3433,7 @@ return {
     ["Ninja Shuriken_Sword_None_Ninja Shuriken"] = 263,
     ["Ninja Training_Emote_None_942"] = 4,
     ["Ninja Wall Flip_Emote_None_939"] = 3,
-    ["NO BATIDÃO_Emote_None_1272"] = 6397,
+    ["NO BATIDÃO_Emote_None_1272"] = 4000,
     ["NOBATJUSTPLUSH_Sword_None_NOBATJUSTPLUSH"] = 0,
     ["Noble Fang_Sword_None_Noble Fang"] = 9,
     ["Nocturne Corset Blade_Sword_None_Nocturne Corset Blade"] = 0,
