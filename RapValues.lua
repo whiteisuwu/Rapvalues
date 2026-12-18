@@ -386,7 +386,7 @@ return {
     ["Black Splash_Explosion_None_Waterblast Black"] = 2,
     ["Blackhole Burst_Explosion_None_Blackhole Burst"] = 10,
     ["Blackhole Gauntlets_Sword_None_Blackhole Gauntlets"] = 142,
-    ["Blackhole Katana_Sword_None_Blackhole Katana"] = 1163,
+    ["Blackhole Katana_Sword_None_Blackhole Katana"] = 200,
     ["Blackhole Scythe_Sword_None_Blackhole Scythe"] = 1194,
     ["Blackhole Set_Sword_None_Blackhole Set"] = 4294,
     ["Blackhole Sword_Sword_None_Blackhole Sword"] = 3043,
