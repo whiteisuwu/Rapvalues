@@ -4,7 +4,7 @@ return {
     ["2024 Explosion_Explosion_None_2024 Explosion"] = 5,
     ["2025 firework_Explosion_None_2025"] = 362274,
     ["2Crow Rig Full_None"] = 0,
-    ["4th July_Explosion_None_4th July"] = 100000,
+    ["4th July_Explosion_None_4th July"] = 5000,
     ["67_Emote_None_1058"] = 15998,
     ["Abracadabra_Emote_None_407"] = 5,
     ["Absolute Cinema_Emote_None_1190"] = 15,
