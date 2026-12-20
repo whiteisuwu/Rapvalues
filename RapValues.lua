@@ -4274,7 +4274,7 @@ return {
     ["Seed Scatter_Explosion_None_Seed Scatter"] = 13,
     ["Seeker's Edge_Sword_None_Seeker's Edge"] = 4,
     ["Selfie_Emote_None_287"] = 19,
-    ["Sentinel Blade_Sword_None_Sentinel Blade"] = 3200,
+    ["Sentinel Blade_Sword_None_Sentinel Blade"] = 2000,
     ["Sentinel Sword_Sword_None_Sentinel Sword"] = 0,
     ["Sentinel's Fury_Explosion_None_Sentinel's Fury"] = 5,
     ["Seraph's Blade_Sword_None_Seraph's Blade"] = 3,
