@@ -1074,7 +1074,7 @@ return {
     ["Dark Matter Explosion_Explosion_None_Dark Matter Explosion"] = 115,
     ["Dark Prince Guardian_Explosion_None_Dark Prince Guardian"] = 1265,
     ["Dark Prince_Emote_None_1297"] = 858,
-    ["Dark Prince_Sword_None_Dark Prince"] = 9000,
+    ["Dark Prince_Sword_None_Dark Prince"] = 8645,
     ["Dark Requiem_Explosion_None_Dark Requiem"] = 21,
     ["Darkened Blade_Sword_None_Darkened Blade"] = 5,
     ["Darkflare_Explosion_None_Darkflare"] = 5,
