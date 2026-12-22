@@ -4049,7 +4049,7 @@ return {
     ["Regret Blades Explosion_Explosion_None_Regret Blades Explosion"] = 1444,
     ["Regret Blades_Emote_None_1197"] = 423,
     ["Regret Blades_Sword_None_Regret Blades"] = 20752,
-    ["Regret_Sword_None_Regret"] = 0,
+    ["Regret_Sword_None_Regret"] = 20999,
     ["Reindeer Blade_Sword_None_Reindeer Blade"] = 37,
     ["Reindeer Hammer_Sword_None_Reindeer Hammer"] = 47,
     ["Reindeer Horn Dagger_Sword_None_Reindeer Horn Dagger"] = 16,
