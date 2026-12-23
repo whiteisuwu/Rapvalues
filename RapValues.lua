@@ -3592,7 +3592,7 @@ return {
     ["Pastel Spear_Sword_None_Pastel Spear"] = 673425,
     ["Pastel Vaporwave_Explosion_None_Pastel Vaporwave"] = 82,
     ["Path of Honor_Sword_None_Path of Honor"] = 10,
-    ["Paw Punch_Explosion_None_Paw Punch"] = 8143,
+    ["Paw Punch_Explosion_None_Paw Punch"] = 6200,
     ["Pay Attention!_Emote_None_292"] = 235,
     ["PB&J Time_Emote_None_857"] = 9,
     ["Peachborne Blade_Sword_None_Peachborne Blade"] = 148,
