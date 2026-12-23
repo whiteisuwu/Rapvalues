@@ -3145,7 +3145,7 @@ return {
     ["Lovescythe_Sword_None_Lovescythe"] = 11,
     ["Lovestruck Burst_Explosion_None_Lovestruck Burst"] = 7,
     ["Lovestruck Twirl_Emote_None_772"] = 7,
-    ["Loving Backblade_Sword_None_Loving Backblade"] = 5405,
+    ["Loving Backblade_Sword_None_Loving Backblade"] = 11500,
     ["Loving Heartlock_Explosion_None_Loving Heartlock"] = 282,
     ["Loyal Oathblade_Sword_None_Loyal Oathblade"] = 13,
     ["Lucid Float_Emote_None_919"] = 10,
