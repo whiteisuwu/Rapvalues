@@ -989,7 +989,7 @@ return {
     ["Crystal Fairyblade_Sword_None_Crystal Fairyblade"] = 5484,
     ["Crystal Fang_Sword_None_Crystal Fang"] = 5,
     ["Crystal Flare_Sword_None_Crystal Flare"] = 10,
-    ["Crystal Greatblade_Sword_None_Crystal Greatblade"] = 2838,
+    ["Crystal Greatblade_Sword_None_Crystal Greatblade"] = 2500,
     ["Crystal Hammer_Sword_None_Crystal Hammer"] = 120,
     ["Crystal Mirror_Explosion_None_Crystal Mirror"] = 173,
     ["Crystal Reaperblade_Sword_None_Crystal Reaperblade"] = 172,
