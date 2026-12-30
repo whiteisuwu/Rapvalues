@@ -3034,7 +3034,7 @@ return {
     ["Kitty Launcher_Sword_None_Kitty Launcher"] = 18927,
     ["Kitty Rocket_Explosion_None_Kitty Rocket"] = 12119,
     ["Kitty_Plushie_2_Sword_None_Kitty_Plushie_2"] = 0,
-    ["Kitty's Big Hug_Explosion_None_Kitty's Big Hug"] = 2600,
+    ["Kitty's Big Hug_Explosion_None_Kitty's Big Hug"] = 3145,
     ["Knee Slide_Emote_None_1241"] = 11,
     ["Knight of the Winter_Sword_None_Knight of the Winter"] = 6,
     ["Knight's Crest_Sword_None_Knight's Crest"] = 15,
