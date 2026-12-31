@@ -4206,7 +4206,7 @@ return {
     ["Runic Blade_Sword_None_Runic Blade"] = 178,
     ["Runic Blast_Explosion_None_Runic Blast"] = 31,
     ["Runic Curse_Explosion_None_Runic Curse"] = 82,
-    ["Runic Dragonslayer_Sword_None_Runic Dragonslayer"] = 10332,
+    ["Runic Dragonslayer_Sword_None_Runic Dragonslayer"] = 7400,
     ["Runic Longsword_Sword_None_Runic Longsword"] = 15,
     ["Runic Portal_Explosion_None_Runic Portal"] = 40,
     ["Runic Redblade_Sword_None_Runic Redblade"] = 413,
